@@ -1,0 +1,14 @@
+/* src/index.css */
+/* @import "tailwindcss" layer(base);
+@import "tailwindcss" layer(components);
+@import "tailwindcss" layer(utilities); */
+@import "tailwindcss";
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('./src/assets/Poppins-SemiBold.ttf') format('ttf');
+    font-weight: 400;
+    /* Normal weight */
+    font-style: normal;
+    /* Regular style */
+}
